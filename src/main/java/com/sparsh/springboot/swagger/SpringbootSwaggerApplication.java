@@ -1,13 +1,9 @@
-package com.hendisantika.springboot.swagger;
+package com.sparsh.springboot.swagger;
 
-import com.hendisantika.springboot.swagger.repository.RecipeRepository;
-import com.hendisantika.springboot.swagger.service.RecipeService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.annotation.Bean;
 import org.springframework.transaction.annotation.EnableTransactionManagement;
 
 @SpringBootApplication

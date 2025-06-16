@@ -1,4 +1,4 @@
-package com.hendisantika.springboot.swagger.model;
+package com.sparsh.springboot.swagger.model;
 
 import jakarta.persistence.*;
 import lombok.*;

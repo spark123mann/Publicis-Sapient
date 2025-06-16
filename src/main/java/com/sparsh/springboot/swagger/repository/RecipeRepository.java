@@ -1,6 +1,6 @@
-package com.hendisantika.springboot.swagger.repository;
+package com.sparsh.springboot.swagger.repository;
 
-import com.hendisantika.springboot.swagger.model.Recipe;
+import com.sparsh.springboot.swagger.model.Recipe;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

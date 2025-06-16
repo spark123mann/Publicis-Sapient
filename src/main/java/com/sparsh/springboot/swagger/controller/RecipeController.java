@@ -1,10 +1,8 @@
-package com.hendisantika.springboot.swagger.controller;
+package com.sparsh.springboot.swagger.controller;
 
-import com.hendisantika.springboot.swagger.model.Recipe;
-import com.hendisantika.springboot.swagger.service.RecipeService;
-import jakarta.annotation.PostConstruct;
+import com.sparsh.springboot.swagger.model.Recipe;
+import com.sparsh.springboot.swagger.service.RecipeService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

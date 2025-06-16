@@ -1,8 +1,8 @@
-package com.hendisantika.springboot.swagger.service;
+package com.sparsh.springboot.swagger.service;
 
-import com.hendisantika.springboot.swagger.model.Recipe;
-import com.hendisantika.springboot.swagger.repository.RecipeRepository;
-import com.hendisantika.springboot.swagger.resonse.RecipeListResponse;
+import com.sparsh.springboot.swagger.model.Recipe;
+import com.sparsh.springboot.swagger.repository.RecipeRepository;
+import com.sparsh.springboot.swagger.resonse.RecipeListResponse;
 import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;
 import org.hibernate.search.mapper.orm.Search;

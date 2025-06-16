@@ -1,4 +1,4 @@
-package com.hendisantika.springboot.swagger.config;
+package com.sparsh.springboot.swagger.config;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import org.springframework.beans.factory.annotation.Value;

@@ -1,6 +1,6 @@
-package com.hendisantika.springboot.swagger.resonse;
+package com.sparsh.springboot.swagger.resonse;
 
-import com.hendisantika.springboot.swagger.model.Recipe;
+import com.sparsh.springboot.swagger.model.Recipe;
 import lombok.Data;
 
 import java.util.List;

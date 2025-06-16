@@ -1,4 +1,4 @@
-package com.hendisantika.springboot.swagger.config;
+package com.sparsh.springboot.swagger.config;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.datatype.joda.JodaModule;
